@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "Crochet Tote Bag",
+    "description": "Beautiful handmade tote bag perfect for everyday use. Made with soft cotton yarn in a lovely purple color.",
+    "price": 999.00,
+    "category": "Bags",
+    "imageUrl": "https://placehold.co/600x600/9333ea/white?text=Tote+Bag",
+    "stock": 10,
+    "featured": true,
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "2",
+    "name": "Cozy Crochet Scarf",
+    "description": "Warm and cozy scarf handmade with premium yarn. Perfect for cold winter days.",
+    "price": 599.00,
+    "category": "Accessories",
+    "imageUrl": "https://placehold.co/600x600/ec4899/white?text=Scarf",
+    "stock": 15,
+    "featured": false,
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "3",
+    "name": "Winter Crochet Hat",
+    "description": "Stylish winter hat with a beautiful pattern. Keeps you warm and fashionable.",
+    "price": 799.00,
+    "category": "Hats",
+    "imageUrl": "https://placehold.co/600x600/9333ea/white?text=Hat",
+    "stock": 8,
+    "featured": true,
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "4",
+    "name": "Baby Blanket",
+    "description": "Soft and gentle baby blanket made with hypoallergenic yarn. Perfect gift for newborns.",
+    "price": 1299.00,
+    "category": "Home",
+    "imageUrl": "https://placehold.co/600x600/ec4899/white?text=Blanket",
+    "stock": 5,
+    "featured": false,
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "5",
+    "name": "Amigurumi Bear",
+    "description": "Adorable handmade crochet bear. Perfect toy for children or decoration.",
+    "price": 499.00,
+    "category": "Toys",
+    "imageUrl": "https://placehold.co/600x600/9333ea/white?text=Bear",
+    "stock": 12,
+    "featured": true,
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "6",
+    "name": "Market Bag",
+    "description": "Eco-friendly market bag that can carry all your groceries. Strong and durable.",
+    "price": 899.00,
+    "category": "Bags",
+    "imageUrl": "https://placehold.co/600x600/ec4899/white?text=Market+Bag",
+    "stock": 20,
+    "featured": false,
+    "createdAt": "2025-01-01"
+  }
+]
